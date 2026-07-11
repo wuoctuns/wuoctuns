@@ -94,8 +94,8 @@ Hiện mình đang tập trung học và phát triển các kỹ năng về:
 ---
 
 # 📫 Thông tin liên hệ
-Email: tuantran192006@gmail.com
-Địa chỉ: Thành phố Hồ Chí Minh, Việt Nam
+- Email: tuantran192006@gmail.com
+- Địa chỉ: Thành phố Hồ Chí Minh, Việt Nam
 ---
 
 # 🎯 Định hướng phát triển
